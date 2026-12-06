@@ -1,6 +1,6 @@
 cask "madi" do
-  version "0.1.8"
-  sha256 "17bc271644a7da5a35db2529147b0ec51e201f3371debc8e2965827e167dfd79"
+  version "0.1.9"
+  sha256 "9affdcdb1d73dd9fa1ed12a1dbf6618fa62fa0c712022c72dcc10f19647f1ab7"
 
   url "https://github.com/ddiiwoong/madi/releases/download/v#{version}/Madi-#{version}.dmg"
   name "Madi"
