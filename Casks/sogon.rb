@@ -1,6 +1,6 @@
 cask "sogon" do
-  version "0.35.0"
-  sha256 "ed02fb728310f22412c1935eaa05f2bc2f8302e4bde4f0994110ef9522880242"
+  version "0.35.1"
+  sha256 "22e21494fdba02839e2638bab95ece7ee5cafa53e0d6f6a3ffd47762b12eb206"
 
   # GitHub Release 자산. 저장소가 공개이므로 **인증 없이 받아진다** — 예전 내부 호스팅이 요구했던
   # 세션과 토큰이 필요 없다.
